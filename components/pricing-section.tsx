@@ -47,7 +47,7 @@ export default function PricingSection() {
                   <span className="ml-2 text-xs">Diskon 50%</span>
                 </p>
                 <p className="mt-1 font-serif text-3xl">
-                  {item.name === "Sistem Custom" ? gi"mulai " : ""}
+                  {item.name === "Sistem Custom" ? "mulai " : ""}
                   {item.promoPrice}
                 </p>
               </div>
