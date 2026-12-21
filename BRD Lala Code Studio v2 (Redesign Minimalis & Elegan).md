@@ -63,7 +63,7 @@ Sisi kiri (teks)
 - Subheadline: Tampil meyakinkan di mata calon pelanggan, mudah ditemukan di Google, dan siap menerima pesanan kapan pun. Dibangun dengan kode asli, bukan template.
 - Tombol utama: Mulai Proyek
 - Tombol sekunder (teks dengan garis bawah): Lihat Karya
-- Di bawah tombol, satu baris kecil berwarna muted: Tersedia untuk 5 proyek pertama dengan diskon 50%
+- Di bawah tombol, satu baris kecil berwarna muted: Khusus 5 proyek pertama DISKON 50%
 
 Sisi kanan: monitor berisi kode (rapikan total)
 
@@ -116,20 +116,20 @@ Bentuk: tiga baris editorial bernomor (bukan tiga kartu bermockup). Kiri nomor d
 
 - Label section: LAYANAN
 - Heading: Apa yang bisa kami bangun untuk Anda
-- Subteks: Dari halaman sederhana sampai sistem yang dipakai tim setiap hari.
+- Subteks: Dimulai dari halaman sederhana hingga sistem yang digunakan setiap hari.
 
 | No | Judul | Deskripsi |
-| 01 | Website & Aplikasi Web | Company profile, landing page, sampai aplikasi web lengkap. |
-| 02 | Sistem Bisnis & Otomasi | Absensi, stok, pesanan, laporan. Pekerjaan berulang kami pindahkan ke sistem, supaya tim Anda fokus ke hal yang lebih penting. |
-| 03 | Integrasi AI | Chatbot, ringkasan otomatis, pengolahan dokumen. AI dipasang di titik yang benar-benar menghemat waktu, bukan sekadar tempelan. |
+| 01 | Website & Aplikasi Web | Company profile, landing page, katalog produk online, booking atau reservasi, toko online sederhana. |
+| 02 | Sistem Bisnis & Otomasi | Kasir dan stok barang, absensi dan slip gaji, invoice dan laporan penjualan. |
+| 03 | Integrasi AI | Live chat di website, chatbot untuk menjawab pertanyaan umum pelanggan, serta otomasi untuk meneruskan chat dan pesanan ke WhatsApp, spreadsheet atau dashboard Anda. |
 
 Hapus dua kartu tambahan lama (“Rapi & Terukur” dan “Siap Digunakan” beserta widget R E A D).
 
 6. Karya Pilihan (Projects)
 
 - Label section: KARYA
-- Heading: Proyek yang sudah dipakai nyata
-- Subteks: Beberapa hasil kerja terbaru, dari website sekolah sampai sistem kepegawaian.
+- Heading: Proyek yang sudah kami kembangkan
+- Subteks: Beberapa hasil pembuatan website kami.
 
 Bentuk: grid 2 kolom (card pertama bisa lebih lebar). Setiap card berisi screenshot asli (rasio 16:10, radius 12px), nama proyek (serif), satu kalimat, dan tag kategori. Hover: gambar zoom pelan 1.03x dan panah muncul. Jika screenshot belum tersedia, beri TODO yang jelas di kode, jangan isi dengan mockup abstrak.
 
@@ -154,8 +154,8 @@ Bentuk: grid 2 kolom (card pertama bisa lebih lebar). Setiap card berisi screens
 Bentuk: timeline horizontal tipis di desktop (garis dengan 4 titik) dan vertikal di mobile. Tanpa kartu mockup. Cukup nomor besar serif berwarna ungu redup, judul, dan dua baris deskripsi.
 
 - Label: PROSES
-- Heading: Dari obrolan sampai online
-- Subteks: Empat langkah yang jelas, supaya Anda selalu tahu proyek sedang sampai di mana.
+- Heading: Alur kerja kami
+- Subteks: Empat langkah yang jelas agar Anda mengetahui progress website Anda.
 
 | No | Judul | Deskripsi |
 | 01 | Diskusi | Kita bicarakan tujuan, target pengguna, dan batasan proyek Anda. |
@@ -169,7 +169,7 @@ Bentuk: dua kolom. Kiri heading dan paragraf, kanan tiga prinsip sebagai daftar 
 
 - Label: TENTANG
 - Heading: Dikerjakan langsung, tanpa perantara
-- Paragraf: Lala Code Studio dijalankan oleh Kahla Luthfiyah Halim, full-stack developer dan AI engineer dari Ciamis. Anda berbicara langsung dengan orang yang menulis kodenya, jadi kebutuhan Anda tidak hilang di tengah jalan.
+- Paragraf: Lala Code Studio dijalankan oleh Kahla Luthfiyah Halim seorang Full-Stack Developer dan AI Engineer dari Ciamis. Anda berbicara langsung dengan orang yang menulis kodenya, jadi semua kebutuhan bisnis Anda ditangani langsung oleh ahlinya
 
 | Prinsip | Deskripsi |
 | Bisnis dulu, kode kemudian | Kami mulai dari masalah Anda, bukan dari teknologi yang sedang tren. |

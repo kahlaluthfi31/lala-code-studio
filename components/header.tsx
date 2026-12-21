@@ -8,11 +8,11 @@ import { getWhatsAppUrl } from "@/lib/contact"
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
   const menuItems = [
-    ["Layanan", "#services"],
-    ["Karya", "#projects"],
-    ["Proses", "#process"],
-    ["Harga", "#pricing"],
-    ["Tentang", "#about"],
+    ["Layanan", "/#services"],
+    ["Karya", "/projects"],
+    ["Proses", "/#process"],
+    ["Harga", "/#pricing"],
+    ["Tentang", "/#about"],
   ]
 
   return (

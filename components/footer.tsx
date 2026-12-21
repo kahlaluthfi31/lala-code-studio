@@ -2,11 +2,11 @@ import { EMAIL_ADDRESS, getWhatsAppUrl } from "@/lib/contact"
 
 export default function Footer() {
   const menu = [
-    ["Layanan", "#services"],
-    ["Karya", "#projects"],
-    ["Proses", "#process"],
-    ["Harga", "#pricing"],
-    ["Tentang", "#about"],
+    ["Layanan", "/#services"],
+    ["Karya", "/projects"],
+    ["Proses", "/#process"],
+    ["Harga", "/#pricing"],
+    ["Tentang", "/#about"],
   ]
 
   return (
@@ -33,7 +33,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-3 text-sm">
               <li><a href={`mailto:${EMAIL_ADDRESS}`} className="transition-colors hover:text-accent-foreground">Email</a></li>
               <li><a href={getWhatsAppUrl()} target="_blank" rel="noreferrer" className="transition-colors hover:text-accent-foreground">WhatsApp</a></li>
-              <li><a href="#projects" className="transition-colors hover:text-accent-foreground">Portofolio</a></li>
+              <li><a href="/projects" className="transition-colors hover:text-accent-foreground">Portofolio</a></li>
             </ul>
           </div>
         </div>

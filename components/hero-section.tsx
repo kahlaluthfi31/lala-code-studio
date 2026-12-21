@@ -26,7 +26,7 @@ export default function HeroSection() {
                 Lihat Karya
               </a>
             </div>
-            <p className="text-xs text-muted-foreground">Tersedia untuk 5 proyek pertama dengan diskon 50%</p>
+            <p className="text-xs text-muted-foreground">Khusus 5 proyek pertama DISKON 50%</p>
           </div>
 
           <div className="relative mx-auto w-full max-w-[560px]">

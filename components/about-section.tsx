@@ -1,7 +1,9 @@
+import { ArrowUpRight } from "lucide-react"
+
 const principles = [
-  ["Bisnis dulu, kode kemudian", "Kami mulai dari masalah Anda, bukan dari teknologi yang sedang tren."],
-  ["Kode yang rapi", "Mudah dirawat dan dikembangkan, bahkan oleh developer lain."],
-  ["Siap berkembang", "Dibangun supaya tetap lancar saat pengunjung dan fitur bertambah."],
+  ["Menganalisis masalah bisnis anda", "Kami mulai dari masalah bisnis dan merancang solusi yang tepat."],
+  ["Komunikasi langsung dengan developer", "Anda berkomunikasi dengan orang yang mengerjakannya sehingga maksud dan tujuan bisnis Anda dapat difahami langsung."],
+  ["Pantau progres kapan saja", "Lihat perkembangan website Anda langsung melalui link demo di setiap tahap."],
 ] as const
 
 export default function AboutSection() {
@@ -12,8 +14,17 @@ export default function AboutSection() {
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-foreground">Tentang</p>
           <h2 className="mt-4 max-w-lg font-serif text-4xl leading-tight md:text-5xl">Dikerjakan langsung, tanpa perantara</h2>
           <p className="mt-6 max-w-[60ch] text-base leading-7 text-muted-foreground">
-            Lala Code Studio dijalankan oleh Kahla Luthfiyah Halim, full-stack developer dan AI engineer dari Ciamis. Anda berbicara langsung dengan orang yang menulis kodenya, jadi kebutuhan Anda tidak hilang di tengah jalan.
+            <span className="text-accent-foreground font-bold">Lala Code Studio</span> dibangun oleh <span className="text-accent-foreground">Kahla Luthfiyah Halim</span> seorang Full-Stack Developer serta merupakan mahasiswi prodi Sistem Informasi. Jadi dapat dipastikan semua kebutuhan bisnis Anda ditangani langsung oleh ahlinya.
           </p>
+          <a
+            href="https://portfolio-kahla.vercel.app/"
+            target="_blank"
+            rel="noreferrer"
+            className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-accent-foreground transition-colors hover:text-foreground"
+          >
+            Lihat profil developer
+            <ArrowUpRight className="h-4 w-4" />
+          </a>
         </div>
 
         <div className="border-t border-border">

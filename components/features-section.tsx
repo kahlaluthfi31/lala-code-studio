@@ -1,9 +1,9 @@
 import { ArrowRight } from "lucide-react"
 
 const services = [
-  ["01", "Website & Aplikasi Web", "Company profile, landing page, sampai aplikasi web lengkap."],
-  ["02", "Sistem Bisnis & Otomasi", "Absensi, stok, pesanan, laporan. Pekerjaan berulang kami pindahkan ke sistem, supaya tim Anda fokus ke hal yang lebih penting."],
-  ["03", "Integrasi AI", "Chatbot, ringkasan otomatis, pengolahan dokumen. AI dipasang di titik yang benar-benar menghemat waktu, bukan sekadar tempelan."],
+  ["01", "Website & Aplikasi Web", "Company profile, landing page penjualan, website portofolio, katalog produk online, booking atau reservasi, toko online."],
+  ["02", "Sistem Bisnis & Otomasi", "Kasir dan stok barang, absensi dan slip gaji, invoice dan laporan penjualan."],
+  ["03", "Integrasi AI", "Live chat di website, chatbot untuk menjawab pertanyaan umum pelanggan, serta otomasi untuk meneruskan chat dan pesanan ke WhatsApp, spreadsheet atau dashboard Anda."],
 ] as const
 
 export default function FeaturesSection() {
@@ -13,7 +13,7 @@ export default function FeaturesSection() {
         <div className="mb-12 md:mb-16">
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-foreground">Layanan</p>
           <h2 className="mt-4 max-w-2xl font-serif text-4xl leading-tight md:text-5xl">Apa yang bisa kami bangun untuk Anda</h2>
-          <p className="mt-4 max-w-[60ch] text-base leading-7 text-muted-foreground">Dari halaman sederhana sampai sistem yang dipakai tim setiap hari.</p>
+          <p className="mt-4 max-w-[60ch] text-base leading-7 text-muted-foreground">Dimulai dari halaman sederhana hingga sistem yang digunakan setiap hari.</p>
         </div>
 
         <div className="border-t border-border">

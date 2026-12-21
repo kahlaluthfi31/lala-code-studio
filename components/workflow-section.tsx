@@ -1,8 +1,8 @@
 const steps = [
-  ["01", "Diskusi", "Kita bicarakan tujuan, target pengguna, dan batasan proyek Anda."],
+  ["01", "Diskusi", "Kami pahami tujuan, masalah bisnis dan target pengguna Anda, lalu sepakati batasan proyek, harga dan jadwal di awal."],
   ["02", "Rancang", "Kami susun struktur halaman dan tampilan, lalu Anda setujui sebelum lanjut."],
-  ["03", "Bangun", "Kode ditulis dan diintegrasikan. Anda bisa melihat progres sepanjang jalan."],
-  ["04", "Rilis & Rawat", "Pengujian, peluncuran, dan pendampingan setelah website online."],
+  ["03", "Bangun", "Website mulai dikerjakan dan Anda bisa memantau progresnya melalui link demo."],
+  ["04", "Rilis & Rawat*", "Pengujian, peluncuran dan pendampingan setelah website online."],
 ] as const
 
 export default function WorkflowSection() {
@@ -11,8 +11,8 @@ export default function WorkflowSection() {
       <div className="mx-auto max-w-7xl px-6">
         <div className="mb-12 md:mb-16">
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-foreground">Proses</p>
-          <h2 className="mt-4 max-w-2xl font-serif text-4xl leading-tight md:text-5xl">Dari obrolan sampai online</h2>
-          <p className="mt-4 max-w-[60ch] text-base leading-7 text-muted-foreground">Empat langkah yang jelas, supaya Anda selalu tahu proyek sedang sampai di mana.</p>
+          <h2 className="mt-4 max-w-2xl font-serif text-4xl leading-tight md:text-5xl">Alur kerja kami</h2>
+          <p className="mt-4 max-w-[60ch] text-base leading-7 text-muted-foreground">Empat langkah yang jelas agar Anda mengetahui progress website Anda.</p>
         </div>
 
         <div className="relative grid gap-10 md:grid-cols-4 md:gap-8">
@@ -27,6 +27,9 @@ export default function WorkflowSection() {
             </article>
           ))}
         </div>
+        <p className="mt-8 text-sm leading-6 text-muted-foreground">
+          *Syarat dan ketentuan berlaku
+        </p>
       </div>
     </section>
   )

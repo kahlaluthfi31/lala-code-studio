@@ -8,9 +8,9 @@ export default function PricingSection() {
       <div className="mx-auto max-w-7xl px-6">
         <div className="text-center">
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent-foreground">Harga</p>
-          <h2 className="mt-4 font-serif text-4xl leading-tight md:text-5xl">Harga yang jelas, tanpa kejutan</h2>
+          <h2 className="mt-4 font-serif text-4xl leading-tight md:text-5xl">Sesuaikan dengan kebutuhan Anda</h2>
           <p className="mx-auto mt-4 max-w-[60ch] text-base leading-7 text-muted-foreground">
-            Pilih paket yang paling dekat dengan kebutuhan Anda. Butuh yang lebih spesifik? <a
+            Butuh bantuan yang lebih spesifik? <a
               href={getWhatsAppUrl("Halo Lala, saya ingin bercerita tentang kebutuhan proyek saya.")}
               target="_blank"
               rel="noreferrer"
@@ -36,7 +36,7 @@ export default function PricingSection() {
             >
               {"featured" in item && item.featured && (
                 <span className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-4 py-1.5 text-xs font-medium text-primary-foreground">
-                  Paling dipilih
+                  Recommended
                 </span>
               )}
               <h3 className="font-serif text-3xl">{item.name}</h3>
@@ -44,10 +44,10 @@ export default function PricingSection() {
               <div className="mt-6 border-y border-border py-5">
                 <p className="text-sm text-muted-foreground">
                   <span className="line-through">{item.regularPrice}</span>
-                  <span className="ml-2 text-xs">normal</span>
+                  <span className="ml-2 text-xs">Diskon 50%</span>
                 </p>
                 <p className="mt-1 font-serif text-3xl">
-                  {item.name === "Sistem Custom" ? "mulai " : ""}
+                  {item.name === "Sistem Custom" ? gi"mulai " : ""}
                   {item.promoPrice}
                 </p>
               </div>
