@@ -2,6 +2,6 @@
   "name": "lala-code-studio-main",
   "compatibility_date": "2026-12-22",
   "assets": {
-    "directory": "./dist"
+    "directory": "./out"
   }
 }
