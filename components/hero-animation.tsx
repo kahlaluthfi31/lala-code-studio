@@ -72,7 +72,7 @@ export function HeroAnimation() {
       ref={frameRef}
       src="/hero-animation.html?embed=1"
       title="Animasi website Lala Code Studio"
-      className="hero-animation-frame pointer-events-none block aspect-[17/11] w-full border-0 lg:h-full lg:aspect-auto"
+      className="hero-animation-frame pointer-events-none block h-full w-full border-0 opacity-40 lg:opacity-100"
     />
   )
 }

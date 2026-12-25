@@ -4,8 +4,12 @@ import { HeroAnimation } from "@/components/hero-animation"
 export default function HeroSection() {
   return (
     <section className="relative isolate grid overflow-hidden scroll-mt-24">
-      <div className="relative order-2 mx-6 mb-12 mt-[-2rem] w-[calc(100%-3rem)] max-w-[560px] justify-self-center overflow-hidden lg:absolute lg:inset-y-0 lg:right-[-12%] lg:order-none lg:mx-0 lg:mb-0 lg:mt-0 lg:w-[90%] lg:max-w-none lg:overflow-visible">
+      <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden lg:inset-y-0 lg:right-[-12%] lg:left-auto lg:w-[90%] lg:overflow-visible">
         <HeroAnimation />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/55 to-background/90 lg:hidden"
+        />
       </div>
       <div className="mx-auto max-w-7xl px-6 py-16 lg:py-24">
         <div className="grid items-center gap-12 lg:grid-cols-2">
