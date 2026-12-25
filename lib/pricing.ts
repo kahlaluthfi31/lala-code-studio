@@ -16,7 +16,22 @@ export type PricingService = {
 const customPackage: PricingPackage = {
   name: "Custom",
   features: [
-    "Untuk kebutuhan di luar Standard, misalnya dua bahasa, ongkir otomatis, atau halaman tambahan",
+    "Untuk kebutuhan di luar Standard, misalnya dua bahasa, ongkir otomatis atau halaman tambahan",
+    "Pesan formulir masuk ke email dan balasan otomatis dan formulir pengunjungpertanyaan masuk ke spreadsheet",
+    "Formulir yang mengirim email dilindungi Cloudflare Turnstile dengan verifikasi di server, kolom jebakan, dan batas kiriman",
+  ],
+}
+
+const landingPageCustomPackage: PricingPackage = {
+  name: "Custom",
+  features: [
+    "Semua isi paket Standard, ditambah fitur sesuai ide dan kebutuhan Anda, contohnya:",
+    "Slider promo atau event di bagian atas website",
+    "Halaman admin untuk mengubah teks dan foto sendiri",
+    "Pesan formulir masuk ke email dengan balasan otomatis",
+    "Data formulir tersimpan otomatis di spreadsheet",
+    "Perlindungan dari bot dan spam",
+    "Dua bahasa atau halaman tambahan",
   ],
 }
 
@@ -31,12 +46,15 @@ export const pricingServices: PricingService[] = [
         regularPrice: "Rp1.500.000",
         promoPrice: "Rp1.050.000",
         features: [
-          "1 halaman: pembuka, tentang usaha, layanan, kontak",
-          "Tampilan sesuai warna usahamu",
+          "Website 1 halaman berisi bagian pembuka, tentang usaha, layanan dan kontak",
+          "Tanya jawab (FAQs) maksimal 5 pertanyaan",
+          "Desain disesuaikan dengan jenis dan warna usaha Anda",
+          "Tampil rapi di HP dan laptop/desktop (responsive)",
           "Tombol WhatsApp dan formulir pesan",
           "Pengaturan dasar agar bisa ditemukan di Google",
-          "Bisa revisi 2 kali",
-          "Selesai 3-5 hari",
+          "Revisi 2 kali",
+          "Gratis konsultasi",
+          "Melihat hasilnya sebelum dipublikasikan",
         ],
       },
       {
@@ -45,17 +63,16 @@ export const pricingServices: PricingService[] = [
         promoPrice: "Rp1.540.000",
         featured: true,
         features: [
-          "Semua isi Basic, halaman lebih panjang",
-          "Foto galeri, ulasan pelanggan, tanya jawab, daftar harga",
+          "Semua yang ada di paket Basic dengan halaman yang lebih panjang",
+          "Foto galeri, ulasan pelanggan, daftar harga",
           "Desain khusus dengan gerakan halus",
           "Peta lokasi Google Maps",
           "Website didaftarkan ke Google",
-          "1 email dengan nama usahamu",
-          "Bisa revisi 3 kali",
-          "Selesai 5-7 hari",
+          "1 email dengan nama usaha Anda",
+          "Revisi hingga 3 kali",
         ],
       },
-      customPackage,
+      landingPageCustomPackage,
     ],
   },
   {

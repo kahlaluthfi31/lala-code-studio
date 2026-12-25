@@ -131,6 +131,13 @@
   display: none;
 }
 
+.cta-dot-pattern {
+  background-image: radial-gradient(circle, rgb(167 139 250 / 18%) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse at center, #000 10%, transparent 85%);
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 10%, transparent 85%);
+}
+
 @media (min-width: 64rem) {
   .hero-animation-frame {
     mask-image: linear-gradient(

@@ -130,18 +130,20 @@ export default function PricingSection() {
                   </li>
                 ))}
               </ul>
-              <a
-                href={getWhatsAppUrl(`Halo Lala, saya tertarik dengan paket ${item.name} ${activeService.label}.`)}
-                target="_blank"
-                rel="noreferrer"
-                className={`mt-auto inline-flex justify-center rounded-full px-5 py-3 text-sm font-medium ${
-                  item.featured
-                    ? "bg-primary text-primary-foreground hover:bg-[#6D28D9]"
-                    : "border border-border hover:border-accent-foreground hover:text-accent-foreground"
-                }`}
-              >
-                Tanya lewat WhatsApp
-              </a>
+              <div className="mt-auto pt-6">
+                <a
+                  href={getWhatsAppUrl(`Halo Lala, saya tertarik dengan paket ${item.name} ${activeService.label}.`)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={`inline-flex w-full justify-center rounded-full px-5 py-3 text-sm font-medium ${
+                    item.featured
+                      ? "bg-primary text-primary-foreground hover:bg-[#6D28D9]"
+                      : "border border-border hover:border-accent-foreground hover:text-accent-foreground"
+                  }`}
+                >
+                  Tanya lewat WhatsApp
+                </a>
+              </div>
             </article>
           ))}
         </div>
