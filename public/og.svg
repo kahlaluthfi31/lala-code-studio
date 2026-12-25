@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#0D0B14"/>
-  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#161224" stroke="#2C2442" stroke-width="2"/>
-  <circle cx="110" cy="110" r="8" fill="#4B4565"/>
-  <circle cx="138" cy="110" r="8" fill="#625C78"/>
-  <circle cx="166" cy="110" r="8" fill="#4B4565"/>
-  <text x="600" y="320" fill="#F5F3FF" font-family="Georgia, serif" font-size="74" text-anchor="middle">Lala Code Studio</text>
-  <text x="600" y="390" fill="#A78BFA" font-family="Arial, sans-serif" font-size="30" text-anchor="middle">Jasa Pembuatan Website</text>
-</svg>

@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { Menu, X } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 import { getWhatsAppUrl } from "@/lib/contact"
 
 export default function Header() {
@@ -18,8 +19,15 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-border/40 bg-background/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <Link href="/" className="font-serif text-lg tracking-tight">
-          Lala Code Studio
+        <Link href="/" className="flex items-center gap-3 font-serif text-lg tracking-tight">
+          <Image
+            src="/logo-lcs.png"
+            alt=""
+            width={40}
+            height={40}
+            className="h-10 w-10 rounded-full object-cover"
+          />
+          <span>Lala Code Studio</span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Navigasi utama">

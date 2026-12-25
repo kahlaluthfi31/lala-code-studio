@@ -93,6 +93,44 @@
   }
 }
 
+@keyframes pricing-slide-in-forward {
+  from {
+    opacity: 0;
+    transform: translateX(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pricing-slide-in-backward {
+  from {
+    opacity: 0;
+    transform: translateX(-1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.pricing-panel-enter-forward {
+  animation: pricing-slide-in-forward 280ms ease-out both;
+}
+
+.pricing-panel-enter-backward {
+  animation: pricing-slide-in-backward 280ms ease-out both;
+}
+
+.pricing-tabs-scroll {
+  scrollbar-width: none;
+}
+
+.pricing-tabs-scroll::-webkit-scrollbar {
+  display: none;
+}
+
 @media (min-width: 64rem) {
   .hero-animation-frame {
     mask-image: linear-gradient(
