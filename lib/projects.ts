@@ -12,7 +12,7 @@ export const projects: Project[] = [
     description: "Landing page dan katalog ekspor komoditas vanili, supaya calon pembeli mengenal produk dalam satu halaman.",
     tags: ["Website", "Katalog"],
     link: "https://vanilla-bean.lalacodestudio.my.id",
-    image: "/img/origin-vanilla.png",
+    image: "/img/vanilla-beans.png",
   },
   {
     title: "Website SMKN 1 Ciamis",
